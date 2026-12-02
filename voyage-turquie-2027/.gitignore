@@ -1,0 +1,4 @@
+build/
+*.mp4
+img_log*.txt
+__pycache__/
